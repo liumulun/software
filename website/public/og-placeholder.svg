@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="传泰智能分享图占位">
+  <!-- Open Graph 分享图占位。替换时建议输出 1200×630 的 PNG 或 JPG，并更新 src/lib/metadata.ts 中的图片路径。 -->
+  <rect width="1200" height="630" fill="#0f1c2e"/>
+  <rect x="72" y="72" width="64" height="64" rx="12" fill="#165DFF"/>
+  <text x="104" y="114" text-anchor="middle" font-size="28" font-family="sans-serif" fill="#ffffff">传</text>
+  <text x="72" y="300" font-size="64" font-family="sans-serif" fill="#ffffff">传泰智能</text>
+  <text x="72" y="370" font-size="28" font-family="sans-serif" fill="#c9d4e5">面向制造现场的工业智能与数字化交付</text>
+  <text x="72" y="540" font-size="20" font-family="sans-serif" fill="#8aa0bd">分享图占位，待替换</text>
+</svg>
