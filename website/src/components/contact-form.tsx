@@ -190,7 +190,7 @@ export function ContactForm() {
           name="message"
           value={values.message}
           aria-invalid={Boolean(errors.message)}
-          placeholder="请简要说明产线类型、关注的问题或期望的交付时间"
+          placeholder="请简要说明关注的产品、井况或测试需求"
           onChange={(event) => update("message", event.target.value)}
         />
       </Field>

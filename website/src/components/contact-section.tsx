@@ -9,11 +9,11 @@ export function ContactSection() {
         <div className="max-w-xl">
           <p className="text-sm font-medium text-[#8eb4ff]">联系我们</p>
           <h2 className="mt-3 text-2xl font-semibold tracking-tight text-white md:text-3xl">
-            需要评估产线方案，欢迎直接沟通
+            需要了解产品与适用井况，欢迎直接沟通
           </h2>
           <p className="mt-3 text-sm leading-7 text-white/70">
-            说明现场设备、关注的质量或效率问题，我们会安排相应同事回复。电话 {siteConfig.phone}，
-            {siteConfig.hours}。
+            可说明关注的产品、井况或测试需求。电话 {siteConfig.phone}，
+            {siteConfig.hours}。电话为展示占位，宣传页未提供联系方式。
           </p>
         </div>
         <div className="flex flex-col gap-3 sm:flex-row">

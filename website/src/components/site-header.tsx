@@ -41,11 +41,13 @@ export function SiteHeader() {
         <Link href="/" className="flex items-center gap-2.5" aria-label={`${siteConfig.name} 首页`}>
           {/* Logo 占位：替换为正式标识时，将下方色块改为 next/image，例如 src="/images/logo.svg"。 */}
           <span className="flex size-8 items-center justify-center rounded-md bg-primary text-sm font-semibold text-white">
-            传
+            川
           </span>
           <span className="flex flex-col leading-none">
             <span className="text-base font-semibold text-ink">{siteConfig.name}</span>
-            <span className="mt-1 text-[11px] tracking-wide text-subtle">{siteConfig.nameEn}</span>
+            <span className="mt-1 hidden max-w-[220px] truncate text-[11px] tracking-wide text-subtle sm:block">
+              {siteConfig.legalName}
+            </span>
           </span>
         </Link>
 

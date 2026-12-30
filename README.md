@@ -1,6 +1,6 @@
-# 传泰智能企业官网
+# 川泰能源企业官网
 
-站点代码位于 `website/`。这是传泰智能（Chuantai）的中文企业官网，使用 Next.js App Router、TypeScript、Tailwind CSS 与 shadcn/ui，并配置为静态导出，便于部署到静态托管。
+站点代码位于 `website/`。这是陕西川泰能源科技开发有限公司的中文企业官网，使用 Next.js App Router、TypeScript、Tailwind CSS 与 shadcn/ui，并配置为静态导出，便于部署到静态托管。产品介绍摘自产品宣传页。
 
 ## 环境要求
 

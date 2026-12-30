@@ -8,7 +8,7 @@ import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata({
   title: "联系我们",
-  description: `联系${siteConfig.name}，提交产线方案需求，或通过电话与地址信息与我们沟通。`,
+  description: `联系${siteConfig.legalName}，提交产品咨询，或通过电话与地址信息沟通。`,
   path: "/contact/",
 });
 

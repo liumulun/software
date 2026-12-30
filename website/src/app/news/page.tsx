@@ -9,7 +9,7 @@ import { pageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = pageMetadata({
   title: "新闻动态",
-  description: "传泰智能的产品更新、服务安排与现场实践说明。",
+  description: "新闻栏目说明。产品宣传页未提供新闻稿。",
   path: "/news/",
 });
 
@@ -18,7 +18,7 @@ export default function NewsPage() {
 
   return (
     <>
-      <PageHero eyebrow="新闻动态" title="产品与服务更新" description="以下内容用于展示新闻列表与详情结构，发布前请替换为正式稿件。" />
+      <PageHero eyebrow="新闻动态" title="新闻内容待更新" description="宣传页未包含新闻稿。正式新闻确认前，本栏目只保留说明。" />
       <section className="mx-auto grid max-w-6xl gap-4 px-4 py-16 md:px-6">
         {articles.map((article) => (
           <Card key={article.slug} className="overflow-hidden md:grid md:grid-cols-[240px_1fr]">

@@ -1,0 +1,109 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { ProductImage } from "@/components/product-image";
+import { Button } from "@/components/ui/button";
+import { getProductBySlug, products } from "@/data/products";
+import { pageMetadata } from "@/lib/metadata";
+
+type ProductDetailProps = {
+  params: Promise<{ slug: string }>;
+};
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return products.map((product) => ({ slug: product.slug }));
+}
+
+export async function generateMetadata({ params }: ProductDetailProps): Promise<Metadata> {
+  const { slug } = await params;
+  const product = getProductBySlug(slug);
+  if (!product) {
+    return pageMetadata({
+      title: "产品未找到",
+      description: "未找到对应的产品介绍。",
+      path: `/products/${slug}/`,
+    });
+  }
+
+  return pageMetadata({
+    title: product.name,
+    description: product.summary,
+    path: `/products/${product.slug}/`,
+  });
+}
+
+export default async function ProductDetailPage({ params }: ProductDetailProps) {
+  const { slug } = await params;
+  const product = getProductBySlug(slug);
+  if (!product) notFound();
+
+  return (
+    <article className="mx-auto max-w-6xl px-4 py-14 md:px-6 md:py-16">
+      <p className="text-sm font-medium text-primary">{product.tagline}</p>
+      <h1 className="mt-3 text-3xl font-semibold tracking-tight text-ink">{product.name}</h1>
+      <p className="mt-4 max-w-3xl text-base leading-8 text-body">{product.summary}</p>
+
+      <div className="mt-10 space-y-10">
+        {product.blocks.map((block) => (
+          <section key={block.name} className="rounded-lg border border-line p-4 md:p-6">
+            <div className="grid items-start gap-6 md:grid-cols-2">
+              <div className="overflow-hidden rounded-md border border-line">
+                <ProductImage
+                  src={block.image}
+                  alt={block.imageAlt}
+                  hint={block.imageHint}
+                  className="aspect-[16/10]"
+                />
+              </div>
+              <div>
+                <h2 className="text-2xl font-semibold text-ink">{block.name}</h2>
+                <p className="mt-3 text-sm leading-7 text-body">{block.summary}</p>
+              </div>
+            </div>
+
+            <h3 className="mt-8 text-lg font-semibold text-ink">核心特点</h3>
+            <ul className="mt-4 grid gap-3 md:grid-cols-2">
+              {block.features.map((feature) => (
+                <li key={feature.title} className="rounded-md bg-surface p-4">
+                  <p className="text-sm font-medium text-ink">{feature.title}</p>
+                  <p className="mt-2 text-sm leading-6 text-body">{feature.detail}</p>
+                </li>
+              ))}
+            </ul>
+
+            <h3 className="mt-8 text-lg font-semibold text-ink">技术参数</h3>
+            <dl className="mt-4 divide-y divide-line rounded-md border border-line">
+              {block.specs.map((spec) => (
+                <div key={spec.label} className="grid gap-1 px-4 py-3 md:grid-cols-[180px_1fr]">
+                  <dt className="text-sm text-subtle">{spec.label}</dt>
+                  <dd className="text-sm text-ink">{spec.value}</dd>
+                </div>
+              ))}
+            </dl>
+
+            <h3 className="mt-8 text-lg font-semibold text-ink">适用场景</h3>
+            <ul className="mt-4 space-y-2 text-sm text-ink">
+              {block.scenes.map((scene) => (
+                <li key={scene} className="flex gap-2">
+                  <span className="mt-2 size-1.5 shrink-0 rounded-full bg-primary" />
+                  {scene}
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
+
+      <div className="mt-10 flex flex-col gap-3 sm:flex-row">
+        <Button asChild variant="outline">
+          <Link href="/products/">返回产品列表</Link>
+        </Button>
+        <Button asChild>
+          <Link href="/contact/">咨询该产品</Link>
+        </Button>
+      </div>
+    </article>
+  );
+}

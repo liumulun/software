@@ -7,7 +7,7 @@ export function SiteFooter() {
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 md:grid-cols-3 md:px-6">
         <div>
           <p className="text-lg font-semibold">{siteConfig.name}</p>
-          <p className="mt-1 text-sm text-white/55">{siteConfig.nameEn}</p>
+          <p className="mt-1 text-sm text-white/55">{siteConfig.legalName}</p>
           <p className="mt-4 max-w-sm text-sm leading-6 text-white/70">{siteConfig.description}</p>
         </div>
         <div>

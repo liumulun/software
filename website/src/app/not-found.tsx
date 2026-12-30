@@ -5,7 +5,7 @@ import { pageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = pageMetadata({
   title: "页面未找到",
-  description: "您访问的页面不存在，或已被移动。可返回传泰智能首页继续浏览。",
+  description: "您访问的页面不存在，或已被移动。可返回川泰能源首页继续浏览。",
   path: "/404/",
 });
 

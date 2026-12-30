@@ -5,7 +5,7 @@ import { siteConfig } from "@/lib/site";
  * 替换步骤：
  * 1. 在高德地图网页搜索公司地址，使用分享中的嵌入能力获取地址。
  * 2. 将下方 iframe 的 src 替换为高德提供的嵌入链接，例如：
- *    https://uri.amap.com/marker?position=经度,纬度&name=传泰智能
+ *    https://uri.amap.com/marker?position=经度,纬度&name=川泰能源
  * 3. 按实际位置更新 title，并确认静态站点允许加载 uri.amap.com。
  * 当前 src 使用 about:blank，仅标明地图区域，不能作为正式定位使用。
  */
