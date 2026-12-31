@@ -32,7 +32,7 @@ export function SiteHeader() {
     <header
       className={cn(
         "sticky top-0 z-50 border-b bg-white transition-shadow duration-200",
-        scrolled || open ? "border-line shadow-[0_8px_24px_rgba(11,31,58,0.06)]" : "border-transparent",
+        scrolled || open ? "border-line shadow-[0_8px_24px_rgba(13,60,56,0.08)]" : "border-transparent",
       )}
     >
       <div className="mx-auto flex min-h-[76px] max-w-7xl items-center justify-between gap-4 px-4 py-2 md:px-6">

@@ -53,10 +53,11 @@ export default function HomePage() {
               {siteConfig.legalName}的产品宣传页介绍无级全通径压裂智能滑套、智能分层注水双系列产品、智能注采联动整体解决方案、油田试井测调仪器系列和系列高精度电子压力计。
             </p>
             <div className="mt-5 overflow-hidden rounded-md">
+              {/* Source: https://www.usgs.gov/media/images/a-pumpjack-active-oil-or-gas-drilling-site-new-mexico */}
               <ProductImage
-                src="/images/products/injection-production.jpg"
-                alt="智能注采联动整体解决方案示意图"
-                hint="智能注采联动整体解决方案示意图"
+                src="/images/products/oilfield-pumpjack.jpg"
+                alt="油田现场的抽油机"
+                hint="油田抽油机现场照片"
                 fit="cover"
                 className="aspect-[16/10]"
               />

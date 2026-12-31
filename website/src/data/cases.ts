@@ -16,8 +16,9 @@ export const cases: CaseStudy[] = [
     industry: "注采联动",
     summary: "智能注采联动整体解决方案已在长庆、华北、新疆、延长等国内多个油田现场应用验证。",
     result: "已在多个油田应用验证",
-    image: "/images/products/injection-production.jpg",
-    imageAlt: "智能注采联动整体解决方案示意图",
+    // Source: https://www.usgs.gov/media/images/a-pumpjack-active-oil-or-gas-drilling-site-new-mexico
+    image: "/images/products/oilfield-pumpjack.jpg",
+    imageAlt: "油田现场的抽油机",
     imageHint: "智能注采联动现场应用",
   },
   {

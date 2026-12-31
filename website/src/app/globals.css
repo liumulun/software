@@ -10,18 +10,18 @@
   --card-foreground: #1d2129;
   --popover: #ffffff;
   --popover-foreground: #1d2129;
-  --primary: #165dff;
+  --primary: #0b746b;
   --primary-foreground: #ffffff;
-  --secondary: #f2f3f5;
+  --secondary: #eef6f4;
   --secondary-foreground: #1d2129;
-  --muted: #f7f8fa;
+  --muted: #f4f8f6;
   --muted-foreground: #4e5969;
-  --accent: #e8f0ff;
-  --accent-foreground: #165dff;
+  --accent: #e5f6f2;
+  --accent-foreground: #0b746b;
   --destructive: #cb272d;
-  --border: #e5e6eb;
-  --input: #e5e6eb;
-  --ring: #165dff;
+  --border: #dce8e4;
+  --input: #dce8e4;
+  --ring: #0b746b;
   --radius: 0.5rem;
 }
 
@@ -47,10 +47,12 @@
   --color-ink: #1d2129;
   --color-body: #4e5969;
   --color-subtle: #86909c;
-  --color-line: #e5e6eb;
-  --color-surface: #f4f7fb;
-  --color-navy: #0b1f3a;
-  --color-navy-soft: #123056;
+  --color-line: #dce8e4;
+  --color-surface: #f3f8f6;
+  --color-navy: #0d3c38;
+  --color-navy-soft: #14564f;
+  --color-primary-hover: #096058;
+  --color-hero-label: #b7ebe3;
   --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC",
     "Source Han Sans SC", system-ui, sans-serif;
   --radius-sm: calc(var(--radius) - 2px);
@@ -72,7 +74,7 @@
   }
 
   :focus-visible {
-    outline: 2px solid #165dff;
+    outline: 2px solid #0b746b;
     outline-offset: 2px;
   }
 

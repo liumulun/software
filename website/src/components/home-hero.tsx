@@ -35,16 +35,16 @@ export function HomeHero() {
 
   return (
     <section className="relative overflow-hidden bg-navy text-white">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(22,93,255,0.28),transparent_36%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_82%_18%,rgba(64,196,168,0.34),transparent_38%)]" />
       <div className="relative mx-auto grid min-h-[520px] max-w-7xl items-center gap-8 px-4 py-12 md:min-h-[560px] md:grid-cols-[1.05fr_0.95fr] md:px-6">
         <div>
-          <p className="text-sm tracking-wide text-[#9ec0ff]">陕西川泰能源科技开发有限公司</p>
+          <p className="text-sm tracking-wide text-hero-label">陕西川泰能源科技开发有限公司</p>
           <h1 className="mt-4 text-3xl font-semibold leading-tight md:text-5xl">{slide.name}</h1>
           <p className="mt-4 max-w-xl text-base leading-7 text-white/80 md:text-lg">{slide.tagline}</p>
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <Link
               href={`/products/${slide.slug}/`}
-              className="inline-flex h-11 items-center rounded-full bg-primary px-5 text-sm font-medium text-white transition-colors hover:bg-[#0e4ad6]"
+              className="inline-flex h-11 items-center rounded-full bg-primary px-5 text-sm font-medium text-white transition-colors hover:bg-primary-hover"
             >
               了解更多
             </Link>

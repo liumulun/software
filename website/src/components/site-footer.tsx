@@ -4,7 +4,7 @@ import { navItems, siteConfig } from "@/lib/site";
 
 export function SiteFooter() {
   return (
-    <footer className="mt-auto bg-[#081628] text-white">
+    <footer className="mt-auto bg-[#082825] text-white">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 md:grid-cols-3 md:px-6">
         <div>
           <div className="flex items-center gap-3">

@@ -35,10 +35,11 @@ export default function AboutPage() {
               </p>
             </div>
           </div>
+          {/* Source: https://www.usgs.gov/media/images/a-pumpjack-active-oil-or-gas-drilling-site-new-mexico */}
           <ProductImage
-            src="/images/products/injection-production.jpg"
-            alt="智能注采联动整体解决方案示意图"
-            hint="智能注采联动整体解决方案示意图"
+            src="/images/products/oilfield-pumpjack.jpg"
+            alt="油田现场的抽油机"
+            hint="油田抽油机现场照片"
             fit="cover"
             className="aspect-[4/3] rounded-lg"
           />
