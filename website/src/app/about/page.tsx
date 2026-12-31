@@ -18,7 +18,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="关于我们"
         title={siteConfig.legalName}
-        description="宣传页载明的公司名称为陕西川泰能源科技开发有限公司。成立时间、人员与地址未在宣传页中给出。"
+        description={`${siteConfig.legalName}，地址：${siteConfig.address}。成立时间与人员介绍未在现有资料中给出。`}
       />
       <section className="bg-white">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 md:grid-cols-2 md:px-6">

@@ -20,7 +20,7 @@ export function pageMetadata({ title, description, path }: PageMetaInput): Metad
       title: fullTitle,
       description,
       url,
-      siteName: siteConfig.name,
+      siteName: siteConfig.legalName,
       locale: "zh_CN",
       type: "website",
       images: [

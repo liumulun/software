@@ -24,7 +24,7 @@ npm run dev
 
 | 变量 | 说明 |
 | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | 站点正式地址，用于 canonical、Open Graph 与 sitemap。未设置时使用 `https://www.chuantai.example`。 |
+| `NEXT_PUBLIC_SITE_URL` | 站点正式地址，用于 canonical、Open Graph 与 sitemap。未设置时使用 `https://chuantai-tech.com`。 |
 | `NEXT_PUBLIC_FORM_ENDPOINT` | 联系表单的第三方提交地址。表单以 `POST` 发送 JSON，字段为 `name`、`company`、`phone`、`email`、`topic`、`message`、`source`。接口需允许浏览器跨域请求。未配置时，表单仍会做前端校验，提交时提示接口尚未配置。 |
 
 `NEXT_PUBLIC_` 变量会在构建时写入静态文件。修改后需要重新执行构建。
@@ -76,7 +76,7 @@ rsync -av --delete website/out/ user@host:/var/www/chuantai/
 
 ## 上线前替换
 
-- 电话、地址、邮箱见 `website/src/lib/site.ts`
+- 公司地址已写入 `website/src/lib/site.ts`。电话与邮箱仍为占位，确认后替换
 - 图片占位组件见 `website/src/components/image-placeholder.tsx`，正式图片可放入 `website/public/images/`
 - 分享图占位为 `website/public/og-placeholder.svg`
 - 高德地图 iframe 占位与替换说明见 `website/src/components/amap-embed.tsx`

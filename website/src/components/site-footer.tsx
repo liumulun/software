@@ -29,17 +29,24 @@ export function SiteFooter() {
         </div>
         <div>
           <p className="text-sm font-medium text-white/90">联系方式</p>
-          <p className="mt-2 text-xs text-white/45">以下电话、邮箱、地址与时间为展示占位，宣传页未提供正式资料。</p>
-          <ul className="mt-3 space-y-2 text-sm leading-6 text-white/70">
+          <ul className="mt-4 space-y-2 text-sm leading-6 text-white/70">
+            <li>地址：{siteConfig.address}</li>
             <li>
               电话：
               <a href={siteConfig.phoneHref} className="hover:text-white">
                 {siteConfig.phone}
               </a>
+              <span className="ml-1 text-xs text-white/45">（占位）</span>
             </li>
-            <li>邮箱：{siteConfig.email}</li>
-            <li>地址：{siteConfig.address}</li>
-            <li>时间：{siteConfig.hours}</li>
+            <li>
+              邮箱：{siteConfig.email}
+              <span className="ml-1 text-xs text-white/45">（占位）</span>
+            </li>
+            <li>
+              时间：{siteConfig.hours}
+              <span className="ml-1 text-xs text-white/45">（占位）</span>
+            </li>
+            <li>网站：{siteConfig.domain}</li>
           </ul>
         </div>
       </div>

@@ -9,7 +9,7 @@ export function ContactSection() {
           <p className="text-sm text-[#9ec0ff]">联系我们</p>
           <h2 className="mt-2 text-2xl font-semibold md:text-3xl">了解产品与适用井况</h2>
           <p className="mt-3 max-w-2xl text-sm leading-7 text-white/70">
-            {siteConfig.legalName}。可通过联系页提交产品咨询。电话、邮箱与地址仍为展示占位，宣传页未提供正式联系方式。
+            {siteConfig.legalName}，地址：{siteConfig.address}。可通过联系页提交产品咨询。电话与邮箱仍为展示占位。
           </p>
         </div>
         <Link
