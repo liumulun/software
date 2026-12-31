@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="川泰能源科技标识">
+  <defs>
+    <linearGradient id="mark-fill" x1="14" y1="6" x2="120" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F6E24C"/>
+      <stop offset="0.26" stop-color="#D4DE38"/>
+      <stop offset="0.48" stop-color="#4EBE62"/>
+      <stop offset="0.7" stop-color="#1A9A86"/>
+      <stop offset="1" stop-color="#0C6EBA"/>
+    </linearGradient>
+    <clipPath id="mark-clip">
+      <circle cx="64" cy="64" r="61"/>
+    </clipPath>
+  </defs>
+  <circle cx="64" cy="64" r="62.5" fill="url(#mark-fill)"/>
+  <g clip-path="url(#mark-clip)" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="7" d="M6 80 L22 65 L30 72 L40 59 L48 67 L63 33 L72 46 L81 37 L93 55 L104 47 L124 76"/>
+    <path stroke-width="6" d="M63 39 L57 60 L52 79"/>
+    <path stroke-width="5.8" d="M81 43 L87 61 L83 77"/>
+    <path stroke-width="6.8" d="M4 91 C 26 83, 44 99, 66 91 C 88 83, 106 97, 126 89"/>
+    <path stroke-width="7.2" d="M2 105 C 24 97, 44 113, 66 105 C 88 97, 108 111, 128 103"/>
+    <path stroke-width="8.2" d="M0 119 C 24 111, 46 127, 68 119 C 90 111, 110 125, 130 117"/>
+  </g>
+  <circle cx="64" cy="64" r="61.2" fill="none" stroke="#f7fbff" stroke-width="2.2"/>
+</svg>

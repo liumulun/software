@@ -78,7 +78,7 @@ rsync -av --delete website/out/ user@host:/var/www/chuantai/
 
 - 公司地址已写入 `website/src/lib/site.ts`。电话与邮箱仍为占位，确认后替换
 - 图片占位组件见 `website/src/components/image-placeholder.tsx`，正式图片可放入 `website/public/images/`
-- 分享图占位为 `website/public/og-placeholder.svg`
+- 网站标识为 `website/public/images/brand/logo-mark.png`，分享图为 `website/public/images/brand/og.png`
 - 高德地图 iframe 占位与替换说明见 `website/src/components/amap-embed.tsx`
 - 公司介绍、案例与新闻为展示文案，发布前请换成确认后的内容
 

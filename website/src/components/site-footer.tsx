@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { navItems, siteConfig } from "@/lib/site";
 
@@ -6,8 +7,13 @@ export function SiteFooter() {
     <footer className="mt-auto bg-[#081628] text-white">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 md:grid-cols-3 md:px-6">
         <div>
-          <p className="text-lg font-semibold">{siteConfig.name}</p>
-          <p className="mt-1 text-sm text-white/60">{siteConfig.legalName}</p>
+          <div className="flex items-center gap-3">
+            <Image src="/images/brand/logo-mark.png" alt="" width={48} height={48} className="size-12 shrink-0" />
+            <div>
+              <p className="text-lg font-semibold">{siteConfig.wordmark}</p>
+              <p className="mt-1 text-sm text-white/60">{siteConfig.legalName}</p>
+            </div>
+          </div>
           <p className="mt-4 max-w-sm text-sm leading-6 text-white/70">{siteConfig.description}</p>
         </div>
         <div>

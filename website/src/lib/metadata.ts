@@ -25,11 +25,10 @@ export function pageMetadata({ title, description, path }: PageMetaInput): Metad
       type: "website",
       images: [
         {
-          // 替换分享图：将 public/og-placeholder.svg 换成 1200×630 的正式图片，并同步修改此处路径。
-          url: "/og-placeholder.svg",
+          url: "/images/brand/og.png",
           width: 1200,
           height: 630,
-          alt: `${siteConfig.name} 分享图占位`,
+          alt: `${siteConfig.legalName}`,
         },
       ],
     },
@@ -37,7 +36,7 @@ export function pageMetadata({ title, description, path }: PageMetaInput): Metad
       card: "summary_large_image",
       title: fullTitle,
       description,
-      images: ["/og-placeholder.svg"],
+      images: ["/images/brand/og.png"],
     },
   };
 }

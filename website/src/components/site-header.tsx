@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -34,14 +35,18 @@ export function SiteHeader() {
         scrolled || open ? "border-line shadow-[0_8px_24px_rgba(11,31,58,0.06)]" : "border-transparent",
       )}
     >
-      <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between gap-4 px-4 md:px-6">
+      <div className="mx-auto flex min-h-[76px] max-w-7xl items-center justify-between gap-4 px-4 py-2 md:px-6">
         <Link href="/" className="flex min-w-0 items-center gap-3" aria-label={`${siteConfig.legalName} 首页`}>
-          {/* Logo 占位：替换为正式标识时，将下方色块改为 next/image。 */}
-          <span className="flex size-10 shrink-0 items-center justify-center rounded-md bg-primary text-base font-semibold text-white">
-            川
-          </span>
+          <Image
+            src="/images/brand/logo-mark.png"
+            alt=""
+            width={44}
+            height={44}
+            className="size-11 shrink-0"
+            priority
+          />
           <span className="min-w-0">
-            <span className="block text-base font-semibold leading-none text-ink">{siteConfig.name}</span>
+            <span className="block text-base font-semibold leading-none text-ink">{siteConfig.wordmark}</span>
             <span className="mt-1 block text-xs leading-4 text-body">{siteConfig.legalName}</span>
           </span>
         </Link>
