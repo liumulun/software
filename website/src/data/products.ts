@@ -193,11 +193,11 @@ export const products: Product[] = [
     summary:
       "整套方案由井下有缆智能分注系统、有缆智能分采系统和地面大数据注采联动平台三部分组成，通过钢管电缆实现井下与地面双向实时通信，突破传统“精细分注、笼统采油”的技术瓶颈，实现注水井分层精准配注、采油井分层精细配产、注采井组大数据智能优化闭环控制，自动识别水流优势通道、生成最优注采方案，实现区块整体稳油控水、提高采收率，已在长庆、华北、新疆、延长等国内多个油田现场应用验证。",
     points: ["有缆智能分注系统", "有缆智能分采系统", "注采联动智能平台", "注采一体稳油控水"],
-    // Source: https://www.usgs.gov/media/images/a-pumpjack-active-oil-or-gas-drilling-site-new-mexico
-    // Public domain USGS photo by Mike Duniway. Cropped and resized from the original.
-    image: "/images/products/oilfield-pumpjack.jpg",
-    imageAlt: "油田现场的抽油机",
-    imageHint: "油田抽油机现场照片",
+    // Source: https://commons.wikimedia.org/wiki/File:BHP-Shenzi_deepwater_offshore_production_platform_(51115227966).jpg
+    // Public domain BSEE photo. Resized from the original.
+    image: "/images/products/offshore-platform.jpg",
+    imageAlt: "海上石油平台",
+    imageHint: "海上石油平台现场照片",
     blocks: [
       {
         name: "有缆智能分注系统（注水端）",
@@ -214,10 +214,10 @@ export const products: Product[] = [
           { label: "适用井型", value: "直井、斜井、水平井、海上油田" },
         ],
         scenes: ["注水井分层精准配注", "注采联动配套注水井"],
-        // Source: https://www.usgs.gov/media/images/a-pumpjack-active-oil-or-gas-drilling-site-new-mexico
-        image: "/images/products/oilfield-pumpjack.jpg",
-        imageAlt: "油田现场的抽油机",
-        imageHint: "油田抽油机现场照片",
+        // Source: https://commons.wikimedia.org/wiki/File:BHP-Shenzi_deepwater_offshore_production_platform_(51115227966).jpg
+        image: "/images/products/offshore-platform.jpg",
+        imageAlt: "海上石油平台",
+        imageHint: "海上石油平台现场照片",
       },
       {
         name: "有缆智能分采系统（采油端）",

@@ -35,11 +35,11 @@ export default function AboutPage() {
               </p>
             </div>
           </div>
-          {/* Source: https://www.usgs.gov/media/images/a-pumpjack-active-oil-or-gas-drilling-site-new-mexico */}
+          {/* Source: https://commons.wikimedia.org/wiki/File:BHP-Shenzi_deepwater_offshore_production_platform_(51115227966).jpg */}
           <ProductImage
-            src="/images/products/oilfield-pumpjack.jpg"
-            alt="油田现场的抽油机"
-            hint="油田抽油机现场照片"
+            src="/images/products/offshore-platform.jpg"
+            alt="海上石油平台"
+            hint="海上石油平台现场照片"
             fit="cover"
             className="aspect-[4/3] rounded-lg"
           />
