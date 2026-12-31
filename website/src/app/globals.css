@@ -48,7 +48,9 @@
   --color-body: #4e5969;
   --color-subtle: #86909c;
   --color-line: #e5e6eb;
-  --color-surface: #f7f8fa;
+  --color-surface: #f4f7fb;
+  --color-navy: #0b1f3a;
+  --color-navy-soft: #123056;
   --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC",
     "Source Han Sans SC", system-ui, sans-serif;
   --radius-sm: calc(var(--radius) - 2px);

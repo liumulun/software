@@ -5,7 +5,7 @@ import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata({
   title: "隐私政策",
-  description: `${siteConfig.name}官网隐私政策，说明联系表单等信息的收集、使用与保存方式。`,
+  description: `${siteConfig.legalName}官网隐私政策，说明联系表单等信息的收集、使用与保存方式。`,
   path: "/privacy/",
 });
 
@@ -32,7 +32,7 @@ const sections = [
   },
   {
     title: "您的权利",
-    body: `如需查询、更正或删除已提交的联系信息，请通过 ${siteConfig.email} 或电话 ${siteConfig.phone} 提出。我们将在核实身份后处理。`,
+    body: `如需查询、更正或删除已提交的联系信息，请通过页面所示占位邮箱或电话提出。我们将在核实身份后处理。正式联系方式确认前，请以届时公布的渠道为准。`,
   },
   {
     title: "政策更新",
@@ -43,14 +43,16 @@ const sections = [
 export default function PrivacyPage() {
   return (
     <>
-      <PageHero eyebrow="隐私政策" title="个人信息处理说明" description="更新日期：2026-12-14" />
-      <section className="mx-auto max-w-3xl space-y-8 px-4 py-16 md:px-6">
-        {sections.map((section) => (
-          <div key={section.title}>
-            <h2 className="text-lg font-semibold text-ink">{section.title}</h2>
-            <p className="mt-2 text-sm leading-7 text-body">{section.body}</p>
-          </div>
-        ))}
+      <PageHero eyebrow="隐私政策" title="个人信息处理说明" description="更新日期：2026-12-31" />
+      <section className="bg-surface">
+        <div className="mx-auto max-w-3xl space-y-6 px-4 py-12 md:px-6">
+          {sections.map((section) => (
+            <div key={section.title} className="rounded-lg border border-line bg-white p-5">
+              <h2 className="text-lg font-semibold text-ink">{section.title}</h2>
+              <p className="mt-2 text-sm leading-7 text-body">{section.body}</p>
+            </div>
+          ))}
+        </div>
       </section>
     </>
   );

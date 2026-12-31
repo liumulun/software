@@ -7,22 +7,23 @@ type ProductImageProps = {
   alt?: string;
   hint: string;
   className?: string;
+  fit?: "contain" | "cover";
 };
 
-/** 有宣传页图片时展示原图；没有可还原图片时保留占位，并在数据字段 imageHint 中说明原因。 */
-export function ProductImage({ src, alt, hint, className }: ProductImageProps) {
+/** 有宣传页图片时展示原图；没有可还原图片时保留占位。 */
+export function ProductImage({ src, alt, hint, className, fit = "contain" }: ProductImageProps) {
   if (!src) {
     return <ImagePlaceholder label={hint} className={className} />;
   }
 
   return (
-    <div className={cn("flex items-center justify-center bg-[#f4f7fb]", className)}>
+    <div className={cn("relative flex items-center justify-center overflow-hidden bg-[#eef3f8]", className)}>
       <Image
         src={src}
         alt={alt || hint}
         width={1200}
         height={800}
-        className="h-full w-full object-contain p-3"
+        className={cn("h-full w-full", fit === "cover" ? "object-cover" : "object-contain p-4")}
       />
     </div>
   );

@@ -2,13 +2,12 @@ import type { Metadata } from "next";
 import { AmapEmbed } from "@/components/amap-embed";
 import { ContactForm } from "@/components/contact-form";
 import { PageHero } from "@/components/page-hero";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { pageMetadata } from "@/lib/metadata";
 import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata({
   title: "联系我们",
-  description: `联系${siteConfig.legalName}，提交产品咨询，或通过电话与地址信息沟通。`,
+  description: `联系${siteConfig.legalName}，提交产品咨询。`,
   path: "/contact/",
 });
 
@@ -17,37 +16,36 @@ export default function ContactPage() {
     <>
       <PageHero
         eyebrow="联系我们"
-        title="说明现场情况，我们据此回复"
-        description="可通过表单提交需求，也可以直接致电。电话、地址与地图位置为展示占位，上线前请替换。"
+        title="提交产品咨询"
+        description="可通过表单说明关注的产品与井况。电话、地址与地图位置为展示占位，宣传页未提供正式联系方式。"
       />
-      <section className="mx-auto grid max-w-6xl gap-8 px-4 py-16 md:grid-cols-[0.9fr_1.1fr] md:px-6">
-        <div className="space-y-4">
-          <Card>
-            <CardHeader>
-              <CardTitle>联系方式</CardTitle>
-            </CardHeader>
-            <CardContent className="space-y-3 text-sm leading-6 text-body">
-              <p>
-                电话：
-                <a href={siteConfig.phoneHref} className="font-medium text-primary">
-                  {siteConfig.phone}
-                </a>
-              </p>
-              <p>邮箱：{siteConfig.email}</p>
-              <p>地址：{siteConfig.address}</p>
-              <p>时间：{siteConfig.hours}</p>
-            </CardContent>
-          </Card>
-          <AmapEmbed />
+      <section className="bg-surface">
+        <div className="mx-auto grid max-w-7xl gap-6 px-4 py-12 md:grid-cols-[0.9fr_1.1fr] md:px-6">
+          <div className="space-y-4">
+            <div className="rounded-lg border border-line bg-white p-6">
+              <h2 className="text-lg font-semibold text-ink">联系方式</h2>
+              <p className="mt-2 text-xs text-subtle">以下信息为展示占位，上线前请替换为正式资料。</p>
+              <div className="mt-4 space-y-3 text-sm leading-6 text-body">
+                <p>
+                  电话：
+                  <a href={siteConfig.phoneHref} className="font-medium text-primary">
+                    {siteConfig.phone}
+                  </a>
+                </p>
+                <p>邮箱：{siteConfig.email}</p>
+                <p>地址：{siteConfig.address}</p>
+                <p>时间：{siteConfig.hours}</p>
+              </div>
+            </div>
+            <AmapEmbed />
+          </div>
+          <div className="rounded-lg border border-line bg-white p-6">
+            <h2 className="text-lg font-semibold text-ink">提交需求</h2>
+            <div className="mt-5">
+              <ContactForm />
+            </div>
+          </div>
         </div>
-        <Card>
-          <CardHeader>
-            <CardTitle>提交需求</CardTitle>
-          </CardHeader>
-          <CardContent>
-            <ContactForm />
-          </CardContent>
-        </Card>
       </section>
     </>
   );

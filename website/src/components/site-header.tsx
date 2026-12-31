@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
+import { SiteSearch } from "@/components/site-search";
 import { Button } from "@/components/ui/button";
 import { navItems, siteConfig } from "@/lib/site";
 import { cn } from "@/lib/utils";
@@ -20,34 +21,28 @@ export function SiteHeader() {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 12);
+    const onScroll = () => setScrolled(window.scrollY > 8);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const solid = scrolled || open;
-
   return (
     <header
       className={cn(
-        "sticky top-0 z-50 transition-[background-color,box-shadow,border-color] duration-200",
-        solid
-          ? "border-b border-line bg-white/95 shadow-[0_1px_8px_rgba(29,33,41,0.06)] backdrop-blur"
-          : "border-b border-transparent bg-white/80",
+        "sticky top-0 z-50 border-b bg-white transition-shadow duration-200",
+        scrolled || open ? "border-line shadow-[0_8px_24px_rgba(11,31,58,0.06)]" : "border-transparent",
       )}
     >
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 md:h-[72px] md:px-6">
-        <Link href="/" className="flex items-center gap-2.5" aria-label={`${siteConfig.name} 首页`}>
-          {/* Logo 占位：替换为正式标识时，将下方色块改为 next/image，例如 src="/images/logo.svg"。 */}
-          <span className="flex size-8 items-center justify-center rounded-md bg-primary text-sm font-semibold text-white">
+      <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between gap-4 px-4 md:px-6">
+        <Link href="/" className="flex min-w-0 items-center gap-3" aria-label={`${siteConfig.legalName} 首页`}>
+          {/* Logo 占位：替换为正式标识时，将下方色块改为 next/image。 */}
+          <span className="flex size-10 shrink-0 items-center justify-center rounded-md bg-primary text-base font-semibold text-white">
             川
           </span>
-          <span className="flex flex-col leading-none">
-            <span className="text-base font-semibold text-ink">{siteConfig.name}</span>
-            <span className="mt-1 hidden max-w-[220px] truncate text-[11px] tracking-wide text-subtle sm:block">
-              {siteConfig.legalName}
-            </span>
+          <span className="min-w-0">
+            <span className="block text-base font-semibold leading-none text-ink">{siteConfig.name}</span>
+            <span className="mt-1 block text-xs leading-4 text-body">{siteConfig.legalName}</span>
           </span>
         </Link>
 
@@ -60,20 +55,22 @@ export function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "rounded-md px-3 py-2 text-sm transition-colors duration-200",
-                  active ? "font-medium text-primary" : "text-body hover:text-ink",
+                  "relative px-3 py-2 text-sm transition-colors duration-200",
+                  active ? "font-medium text-primary" : "text-ink hover:text-primary",
                 )}
                 aria-current={active ? "page" : undefined}
               >
                 {item.label}
+                {active ? <span className="absolute inset-x-3 -bottom-1 h-0.5 bg-primary" /> : null}
               </Link>
             );
           })}
         </nav>
 
-        <div className="hidden lg:block">
+        <div className="hidden items-center gap-3 lg:flex">
+          <SiteSearch />
           <Button asChild>
-            <Link href="/contact/">获取方案</Link>
+            <Link href="/contact/">联系我们</Link>
           </Button>
         </div>
 
@@ -93,7 +90,10 @@ export function SiteHeader() {
 
       {open ? (
         <nav id="mobile-nav" className="border-t border-line bg-white px-4 py-3 lg:hidden" aria-label="移动端导航">
-          <div className="mx-auto flex max-w-6xl flex-col gap-1">
+          <div className="relative mb-3">
+            <SiteSearch compact />
+          </div>
+          <div className="flex flex-col gap-1">
             {navItems.map((item) => {
               const href = normalizePath(item.href);
               const active = href === "/" ? current === "/" : current === href || current.startsWith(`${href}/`);
@@ -112,9 +112,6 @@ export function SiteHeader() {
                 </Link>
               );
             })}
-            <Button asChild className="mt-2" onClick={() => setOpen(false)}>
-              <Link href="/contact/">获取方案</Link>
-            </Button>
           </div>
         </nav>
       ) : null}

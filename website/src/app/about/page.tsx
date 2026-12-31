@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero } from "@/components/page-hero";
 import { ProductImage } from "@/components/product-image";
-import { SectionHeading } from "@/components/section-heading";
-import { Card, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { products } from "@/data/products";
 import { pageMetadata } from "@/lib/metadata";
 import { siteConfig } from "@/lib/site";
@@ -19,41 +18,41 @@ export default function AboutPage() {
       <PageHero
         eyebrow="关于我们"
         title={siteConfig.legalName}
-        description="宣传页载明的公司名称为陕西川泰能源科技开发有限公司。公司地址、成立时间与人员介绍未在宣传页中给出。"
+        description="宣传页载明的公司名称为陕西川泰能源科技开发有限公司。成立时间、人员与地址未在宣传页中给出。"
       />
-      <section className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 md:grid-cols-2 md:px-6">
-        <div>
-          <SectionHeading eyebrow="公司与产品" title="宣传页中的产品范围" />
-          <div className="mt-5 space-y-4 text-sm leading-7 text-body">
-            <p>
-              {siteConfig.legalName}的五份产品宣传页分别介绍无级全通径压裂智能滑套、智能分层注水双系列产品、智能注采联动整体解决方案、油田试井测调仪器系列和系列高精度电子压力计。
-            </p>
-            <p>
-              智能注采联动整体解决方案宣传页写明，该方案已在长庆、华北、新疆、延长等国内多个油田现场应用验证。系列高精度电子压力计宣传页写明，产品已在国内各大油田及海上油田广泛应用。
-            </p>
+      <section className="bg-white">
+        <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 md:grid-cols-2 md:px-6">
+          <div>
+            <p className="text-xs tracking-[0.16em] text-primary">ABOUT US</p>
+            <h2 className="mt-2 text-2xl font-semibold text-ink">宣传页中的产品范围</h2>
+            <span className="mt-3 block h-0.5 w-10 bg-primary" />
+            <div className="mt-5 space-y-4 text-sm leading-7 text-body">
+              <p>
+                {siteConfig.legalName}的五份产品宣传页分别介绍无级全通径压裂智能滑套、智能分层注水双系列产品、智能注采联动整体解决方案、油田试井测调仪器系列和系列高精度电子压力计。
+              </p>
+              <p>
+                智能注采联动整体解决方案宣传页写明，该方案已在长庆、华北、新疆、延长等国内多个油田现场应用验证。系列高精度电子压力计宣传页写明，产品已在国内各大油田及海上油田广泛应用。
+              </p>
+            </div>
           </div>
-        </div>
-        <div className="overflow-hidden rounded-lg border border-line">
           <ProductImage
             src="/images/products/injection-production.jpg"
             alt="智能注采联动整体解决方案示意图"
             hint="智能注采联动整体解决方案示意图"
-            className="aspect-[4/3]"
+            fit="cover"
+            className="aspect-[4/3] rounded-lg"
           />
         </div>
       </section>
-
       <section className="bg-surface">
-        <div className="mx-auto max-w-6xl px-4 py-16 md:px-6">
-          <SectionHeading eyebrow="产品" title="宣传页对应的五类产品" />
-          <div className="mt-8 grid gap-4 md:grid-cols-2">
+        <div className="mx-auto max-w-7xl px-4 py-14 md:px-6">
+          <h2 className="text-2xl font-semibold text-ink">宣传页对应的五类产品</h2>
+          <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {products.map((product) => (
-              <Card key={product.slug}>
-                <CardHeader>
-                  <CardTitle>{product.name}</CardTitle>
-                  <CardDescription>{product.tagline}</CardDescription>
-                </CardHeader>
-              </Card>
+              <Link key={product.slug} href={`/products/${product.slug}/`} className="rounded-lg border border-line bg-white p-5 hover:border-primary/40">
+                <h3 className="font-semibold text-ink">{product.name}</h3>
+                <p className="mt-2 text-sm leading-6 text-body">{product.tagline}</p>
+              </Link>
             ))}
           </div>
         </div>

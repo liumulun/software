@@ -1,5 +1,4 @@
 import type { MetadataRoute } from "next";
-import { newsArticles } from "@/data/news";
 import { products } from "@/data/products";
 import { siteConfig } from "@/lib/site";
 
@@ -9,15 +8,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const paths = ["/", "/about/", "/products/", "/news/", "/contact/", "/privacy/"];
   const pages = paths.map((path) => ({
     url: new URL(path, siteConfig.url).toString(),
-    lastModified: new Date("2026-12-14"),
-  }));
-  const news = newsArticles.map((article) => ({
-    url: new URL(`/news/${article.slug}/`, siteConfig.url).toString(),
-    lastModified: new Date(article.date),
+    lastModified: new Date("2026-12-31"),
   }));
   const productPages = products.map((product) => ({
     url: new URL(`/products/${product.slug}/`, siteConfig.url).toString(),
-    lastModified: new Date("2026-12-30"),
+    lastModified: new Date("2026-12-31"),
   }));
-  return [...pages, ...news, ...productPages];
+  return [...pages, ...productPages];
 }

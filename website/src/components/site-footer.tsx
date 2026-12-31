@@ -3,11 +3,11 @@ import { navItems, siteConfig } from "@/lib/site";
 
 export function SiteFooter() {
   return (
-    <footer className="mt-auto border-t border-line bg-[#111827] text-white">
-      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 md:grid-cols-3 md:px-6">
+    <footer className="mt-auto bg-[#081628] text-white">
+      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 md:grid-cols-3 md:px-6">
         <div>
           <p className="text-lg font-semibold">{siteConfig.name}</p>
-          <p className="mt-1 text-sm text-white/55">{siteConfig.legalName}</p>
+          <p className="mt-1 text-sm text-white/60">{siteConfig.legalName}</p>
           <p className="mt-4 max-w-sm text-sm leading-6 text-white/70">{siteConfig.description}</p>
         </div>
         <div>
@@ -29,7 +29,8 @@ export function SiteFooter() {
         </div>
         <div>
           <p className="text-sm font-medium text-white/90">联系方式</p>
-          <ul className="mt-4 space-y-2 text-sm leading-6 text-white/70">
+          <p className="mt-2 text-xs text-white/45">以下电话、邮箱、地址与时间为展示占位，宣传页未提供正式资料。</p>
+          <ul className="mt-3 space-y-2 text-sm leading-6 text-white/70">
             <li>
               电话：
               <a href={siteConfig.phoneHref} className="hover:text-white">
@@ -43,7 +44,7 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-white/10">
-        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-4 text-xs text-white/50 md:flex-row md:items-center md:justify-between md:px-6">
+        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-4 text-xs text-white/50 md:flex-row md:items-center md:justify-between md:px-6">
           <p>
             © {new Date().getFullYear()} {siteConfig.legalName}
           </p>
